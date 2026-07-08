@@ -20,10 +20,11 @@ Requires [pipx](https://pipx.pypa.io/) (installs Python CLI tools into isolated 
 brew install pipx   # if you don't already have it
 ```
 
-Then install this tool:
+Clone and install:
 
 ```bash
-pipx install /Users/jhull1/workarea/jhull1/zoom
+git clone git@github.com:jimloco/zoom-transcript-scraper.git
+pipx install ./zoom-transcript-scraper
 ```
 
 This puts a `zoom-transcript-scraper` command on your `PATH` (in `~/.local/bin`), usable from any directory — no `poetry` needed afterward.
@@ -49,7 +50,7 @@ One-time browser setup (Playwright needs its own Chromium binary, separate from 
 `pipx install` copies the code into its own isolated venv, so it won't pick up source edits automatically:
 
 ```bash
-pipx install /Users/jhull1/workarea/jhull1/zoom --force
+pipx install ./zoom-transcript-scraper --force
 ```
 
 ## Usage
