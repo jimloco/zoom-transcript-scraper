@@ -1,0 +1,28 @@
+[project]
+name = "zoom-transcript-scraper"
+version = "0.1.0"
+description = "Reconstructs a WebVTT transcript from a password-protected Zoom cloud recording's browser-rendered transcript panel."
+authors = [{ name = "Jim Hull", email = "code@jimloco.com" }]
+requires-python = ">=3.12,<4.0"
+dependencies = ["playwright (>=1.45,<2.0)"]
+
+[project.scripts]
+zoom-transcript-scraper = "zoom_transcript_scraper.cli:main"
+
+[tool.poetry]
+packages = [{ include = "zoom_transcript_scraper", from = "src" }]
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3"
+tox = "^4.18"
+pylint = "^3.2"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.pylint.master]
+disable = ["duplicate-code"]
+
+[tool.pylint.format]
+max-line-length = 100

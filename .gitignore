@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Poetry / venv
+.venv/
+
+# Test / lint artifacts
+.pytest_cache/
+.tox/
+.pylint.d/
+.coverage
+htmlcov/
+
+# Claude Code session state
+.claude/
+
+# OS
+.DS_Store
